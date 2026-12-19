@@ -5,7 +5,10 @@ class Solution {
         String x=s.substring(0,l);
         if(!x.equals(words[0])) return false;
         StringBuilder sb=new StringBuilder();
+        int p=0;
         for(String t:words){
+            p+=t.length();
+            if(p>s.length()) return false;
             sb.append(t);
             if(s.equals(sb.toString())) return true;
         }
