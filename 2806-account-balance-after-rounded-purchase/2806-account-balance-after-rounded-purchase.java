@@ -1,8 +1,7 @@
 class Solution {
     public int accountBalanceAfterPurchase(int p) {
         int r=p%10;
-        int d=10-r;
-        if(r>=5) p+=d;
+        if(r>=5) p+=10-r;
         else p-=r;
         return 100-p;
     }
